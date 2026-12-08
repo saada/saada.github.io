@@ -207,6 +207,11 @@ const byNewest = (a: Post, b: Post) => b.pubDate.localeCompare(a.pubDate);
 // the Medium feed cannot be reached.
 const ownPosts: Post[] = [
   {
+    title: "A misclick shouldn't break CI",
+    link: "https://evergreen.carta.com/blog/a-misclick-shouldnt-break-ci",
+    pubDate: "2026-12-08 00:00:00",
+  },
+  {
     title: "How Claude's Fable 5.2 Revived Warcraft III and StarCraft II Custom Maps Inside Dota 2",
     link: "/blog/custom-maps-in-dota/",
     pubDate: "2026-11-16 00:00:00",
